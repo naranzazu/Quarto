@@ -1,0 +1,14 @@
+---
+title: "My Second Quarto Document"
+author: "Nicolas"
+format: html
+execute:
+  echo: false
+---
+
+
+```{r}
+#| label: Last
+#| message: false
+library(tidyverse)
+```
